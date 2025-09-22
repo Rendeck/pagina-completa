@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shorts - Elige Hoy</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;700&family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="img/elige_hoy.png" type="image/png" />
+    <style>
+    body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal de tarjetas */
+/* Contenedor principal de tarjetas */
+.video-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+  justify-items: center;
+}
+
+/* Tarjeta individual */
+.video {
+  width: 100%;
+  max-width: 350px;       /* Tamaño máximo para mantener consistencia */
+  height: 500px;          /* Altura fija para todas las tarjetas */
+  border-radius: 18px;
+  overflow: hidden;
+  background: #1f1f2e;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hover efecto */
+.video:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Imagen o video dentro de la tarjeta */
+.video iframe,
+.video img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+  border-radius: 18px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Oscurecer al hacer hover */
+.video:hover iframe,
+.video:hover img {
+  filter: brightness(0.85) contrast(1.05);
+  transform: scale(1.05);
+}
+
+/* Título y overlay */
+.video p {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  margin: 0;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+  z-index: 2;
+}
+
+/* Overlay degradado suave */
+.video::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.7) 80%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .video {
+    max-width: 90%;
+    height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .video {
+    max-width: 100%;
+    height: 320px;
+  }
+}
+    </style>
+  </head>
+  <body>
+    <!-- Logo -->
+    <div class="header">
+      <img
+        src="https://eligehoyaepsicologos.com/img/cropped-logologoi-1.png"
+        alt="Logo"
+        class="logo"
+      />
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+      <div class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="especialistas.html">Especialistas</a>
+        <div class="has-submenu-container">
+          <a href="#" class="has-submenu">Servicios</a>
+          <div class="submenu">
+            <a href="terapia_individual.html">Terapia Individual</a>
+            <a href="terapia_pareja.html">Terapia de Pareja</a>
+            <a href="terapia_adolescente.html">Terapia para Adolescentes</a>
+            <a href="terapia_infantil.html">Terapia Infantil y de Lenguaje</a>
+            <a href="terapia_familiar.html">Terapia Familiar</a>
+            <a href="terapia_grupal.html">Terapia Grupal</a>
+            <a href="terapia_alternativa.html">Terapia Alternativa</a>
+            <a href="orientacion_vocacional.html">Orientación Vocacional</a>
+            <a href="peritaje_psicologico.html">Dictamen Psicológico</a>
+          </div>
+        </div>
+        <a href="blog.html">Blog</a>
+        <a href="convenios.html">Convenios</a>
+        <a href="factura.html">Facturación</a>
+      </div>
+    </nav>
+ <div class="video-container">
+  <div class="video" data-src="https://www.youtube.com/embed/HkiXHGuH6xQ">
+    <iframe
+      src="https://www.youtube.com/embed/HkiXHGuH6xQ"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <div class="video" data-src="https://www.youtube.com/embed/-HqNLWU841c">
+<iframe
+  width="315"
+  height="560"
+  src="https://www.youtube.com/embed/KYEhvfFfoVU"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen
+></iframe>
+  </div>
+
+  <div class="video" data-src="https://www.youtube.com/embed/w0jAhGFHIX4">
+    <iframe
+      src="https://www.youtube.com/embed/w0jAhGFHIX4"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <div class="video" data-src="https://www.youtube.com/embed/OTgk6z_WUoU">
+   <iframe
+  width="315"
+  height="560"
+  src="https://www.youtube.com/embed/2hXi0uJEppg"
+  title="Título del video"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen
+></iframe>
+  </div>
+</div>
+
+
+    <!-- Modal -->
+    <div class="modal" id="videoModal">
+      <div class="modal-content">
+        <button class="close-btn" data-close>&times;</button>
+        <iframe
+          id="modalVideo"
+          src=""
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const videos = document.querySelectorAll(".video");
+        const modal = document.getElementById("videoModal");
+        const modalVideo = document.getElementById("modalVideo");
+        const closeBtn = modal.querySelector("[data-close]");
+        const modalContent = modal.querySelector(".modal-content");
+
+        // Función para abrir modal
+        function openModal(src) {
+          modalVideo.src = src + "?autoplay=1";
+          modal.classList.add("is-open");
+        }
+
+        // Función para cerrar modal
+        function closeModal() {
+          modalVideo.src = "";
+          modal.classList.remove("is-open");
+        }
+
+        // Click en los videos
+        videos.forEach((video) => {
+          video.addEventListener("click", () => {
+            const src = video.dataset.src;
+            openModal(src);
+          });
+        });
+
+        // Click en botón de cerrar
+        closeBtn.addEventListener("click", closeModal);
+
+        // Click fuera del contenido
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal || (modalContent.contains(e.target) && !modalVideo.contains(e.target))) {
+            closeModal();
+          }
+        });
+
+        // Cerrar con Escape
+        window.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && modal.classList.contains("is-open")) {
+            closeModal();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-logo">
+        <img
+          src="https://eligehoyaepsicologos.com/img/Frame-4.png"
+          alt="Logo"
+        />
+      </div>
+      <h2>Síguenos en redes sociales</h2>
+      <div class="social-icons">
+        <a
+          href="https://www.facebook.com/eligehoyarmoniaemocional/about/?_rdr"
+          target="_blank"
+          ><i class="fab fa-facebook"></i
+        ></a>
+        <a href="https://www.instagram.com/elige_hoy/" target="_blank"
+          ><i class="fab fa-instagram"></i
+        ></a>
+        <a
+          href="https://www.youtube.com/@eligehoyaepsicologos8712/featured"
+          target="_blank"
+          ><i class="fab fa-youtube"></i
+        ></a>
+        <a href="https://www.tiktok.com/@eligehoyaepsiclog" target="_blank"
+          ><i class="fab fa-tiktok"></i
+        ></a>
+        <a
+          href="https://www.doctoralia.com.mx/clinicas/psicologos-elige-hoy"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          aria-label="Doctoralia"
+          ><i class="fa-solid fa-user-doctor"></i
+        ></a>
+      </div>
+      <p><a href="./aviso.html">Aviso de privacidad</a></p>
+      <p><a href="./politicas.html">Consulta Nuestras Políticas</a></p>
+      <p>
+        Copyright 2025 Elige Hoy A.E. Psicólogos. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+      function toggleMenu() {
+        const menu = document.querySelector(".menu");
+        menu.classList.toggle("show");
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const submenuBtn = document.querySelector(".has-submenu");
+        const submenuContainer = submenuBtn.closest(".has-submenu-container");
+
+        submenuBtn.addEventListener("click", (e) => {
+          e.preventDefault();
+          submenuContainer.classList.toggle("active");
+        });
+      });
+
+      (function () {
+        const nav = document.querySelector("nav");
+        const threshold = 12;
+        function toggleNavGlass() {
+          if (window.scrollY > threshold) {
+            nav.classList.add("nav-glass");
+          } else {
+            nav.classList.remove("nav-glass");
+          }
+        }
+        window.addEventListener("scroll", toggleNavGlass, { passive: true });
+        window.addEventListener("load", toggleNavGlass);
+      })();
+    </script>
+  </body>
+</html>
